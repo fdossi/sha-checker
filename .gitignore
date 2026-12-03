@@ -1,0 +1,30 @@
+# Legacy / non-project scripts in local workspace
+sha_checker.pyw
+sha256_checker.pyw
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Windows OS thumbnails & metadata
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor / IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary & log files
+*.log
+*.tmp
