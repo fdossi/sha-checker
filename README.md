@@ -76,8 +76,8 @@ powershell -ExecutionPolicy Bypass -File .\uninstall_windows.ps1
 | `uninstall_windows.ps1` | Removes the Explorer right-click menu and user `PATH` entry |
 | `USER_MANUAL.md` | Step-by-step user guide and troubleshooting reference |
 | `README.md` | Project overview and quick setup instructions |
-| `LICENSE` | GNU Affero General Public License v3.0 (GNU AGPLv3) |
+| `LICENSE` | MIT License |
 
 ## License
 
-This project is licensed under the **GNU Affero General Public License v3.0 (GNU AGPLv3)**. See the [LICENSE](LICENSE) file for the full license text.
+This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for the full license text.
