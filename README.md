@@ -49,8 +49,12 @@ powershell -ExecutionPolicy Bypass -File .\install_windows.ps1
 ```
 
 Once installed:
-- Right-click any file in Windows Explorer and choose **Check File Hash (SHA/MD5)** (on Windows 11, click **Show more options** or press **Shift + Right-click**).
+- On **Windows 11**, press **`Shift + Right-click`** on any file in Windows Explorer (or right-click and click **Show more options**) to invoke the full context menu and choose **Check File Hash (SHA/MD5)**. On **Windows 10**, it appears directly on a regular right-click.
 - You can also launch `hash_checker.pyw` from any new terminal window or `Win + R`.
+
+> **Tip (Windows 11):** Holding **`Shift`** while right-clicking a file opens the classic context menu directly so **Check File Hash (SHA/MD5)** is immediately visible, as shown below:
+
+![Check File Hash (SHA/MD5) in Windows Explorer right-click menu](screenshot.png)
 
 ### Uninstall
 
@@ -76,6 +80,7 @@ powershell -ExecutionPolicy Bypass -File .\uninstall_windows.ps1
 | `uninstall_windows.ps1` | Removes the Explorer right-click menu and user `PATH` entry |
 | `USER_MANUAL.md` | Step-by-step user guide and troubleshooting reference |
 | `README.md` | Project overview and quick setup instructions |
+| `screenshot.png` | Screenshot of the Windows Explorer right-click menu integration |
 | `LICENSE` | MIT License |
 
 ## License
